@@ -1,6 +1,18 @@
+*{
+box-sizing: border-box;
+
+
+}
+h2{
+color: green;
+
+
+}
+
+
 body{
 background-color: antiquewhite;
-
+margin: 30px;
 
 
 }
@@ -8,10 +20,10 @@ main{
 background-color: white;
 display: grid;
 grid-template-areas: 
-"h h"
-"n n"
-"as ar"
-"f f"
+"h h h"
+"n n n"
+"as s s"
+"f f f"
 ;
 
 
@@ -37,21 +49,69 @@ margin: 5px;
 }
 aside{
 grid-area: as;
-
+width: 250px;
 
 }
-article{
-grid-area: ar;
+section{
+border: 1px black solid;
+margin: 10px;
+
+}
+section img{
+max-width: 300px;
+align-content: center;
+margin-left: 100px;
 
 }
 
 footer{
 grid-area:f ;
+text-align: center;
+color: green;
 
 }
+
+
 img{
 max-width: 100%;
 border: 3px solid black;
-width: 250px;
+grid-area: img;
+align-items: center;
+}
+
+
+
+h3{
+color: green;
+background-color: gray;
+border: 1px solid black;
+padding: 5px;
+
+
+
+
+}
+p{
+margin-top: 40px ;
+margin-bottom: 120px;
+
+
+
+}
+
+
+@media screen and (max-width:600px) {
+    
+main{
+display: grid;
+grid-template-areas: 
+""
+
+
+
+
+;
+
+
 
 }
