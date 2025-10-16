@@ -1,0 +1,57 @@
+body{
+background-color: antiquewhite;
+
+
+
+}
+main{
+background-color: white;
+display: grid;
+grid-template-areas: 
+"h h"
+"n n"
+"as ar"
+"f f"
+;
+
+
+}
+header{
+grid-area: h;
+
+
+}
+
+nav{
+background-color: green;
+padding: 5px;
+margin: 5px;
+grid-area: n;
+
+}
+a{
+color: white;
+text-decoration: none;
+margin: 5px;
+
+}
+aside{
+grid-area: as;
+
+
+}
+article{
+grid-area: ar;
+
+}
+
+footer{
+grid-area:f ;
+
+}
+img{
+max-width: 100%;
+border: 3px solid black;
+width: 250px;
+
+}
